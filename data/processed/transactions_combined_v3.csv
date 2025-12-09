@@ -1,0 +1,1007 @@
+date,description,merchant_name,amount,transaction_type,category_raw,text,category_clean
+2023-02-01,Whole Foods Market #2094,Whole Foods Market,-95.32,debit,groceries,Whole Foods Market Whole Foods Market #2094,Groceries
+2023-02-28,Salary Payment ACME Corp,ACME Corp,2500.0,deposit,income,ACME Corp Salary Payment ACME Corp,Income
+2023-02-05,Netflix Subscription Feb,Netflix,-56.8,debit,entertainment,Netflix Netflix Subscription Feb,Entertainment
+2023-02-26,GreenLeaf Apartments Rent,GreenLeaf Apartments,-1350.0,payment,housing,GreenLeaf Apartments GreenLeaf Apartments Rent,Other
+2023-02-11,Starbucks Coffee,Starbucks,-45.0,debit,dining,Starbucks Starbucks Coffee,Dining
+2023-02-03,Amazon DE Order #584139,Amazon DE,-120.79,debit,shopping,Amazon DE Amazon DE Order #584139,Shopping
+2023-02-08,Tesco Superstore Groceries,Tesco,-88.99,debit,groceries,Tesco Tesco Superstore Groceries,Groceries
+2023-02-19,Comcast Utilities Bill,Comcast,-135.0,payment,utilities,Comcast Comcast Utilities Bill,Utilities
+2023-02-17,Hudson's Bay Apparel,Hudson's Bay,-72.49,debit,shopping,Hudson's Bay Hudson's Bay Apparel,Shopping
+2023-02-12,Apple Music Subscription,Apple Music,-9.99,debit,entertainment,Apple Music Apple Music Subscription,Entertainment
+2023-02-10,GreenLeaf Apartments Rent,GreenLeaf Apartments,-435.5,payment,housing,GreenLeaf Apartments GreenLeaf Apartments Rent,Other
+2023-02-04,Uber Ride Downtown,Uber,-13.7,debit,transportation,Uber Uber Ride Downtown,Transportation
+2023-02-18,Optus Mobile Bill,Optus,-99.99,payment,utilities,Optus Optus Mobile Bill,Utilities
+2023-02-15,StateFarm Auto Insurance,StateFarm,-320.0,payment,insurance,StateFarm StateFarm Auto Insurance,Other
+2023-02-01,Spotify Family Plan,Spotify,-15.99,debit,entertainment,Spotify Spotify Family Plan,Entertainment
+2023-02-09,PayPal Test Transaction,PayPal Test Transaction,-7.5,other,uncategorized,PayPal Test Transaction PayPal Test Transaction,Other
+2023-02-20,Chase ATM Withdrawal Fee,Chase Bank,-2.5,fee,bank_fees,Chase Bank Chase ATM Withdrawal Fee,Other
+2023-02-21,Amazon US Refund,Amazon US,44.99,refund,shopping,Amazon US Amazon US Refund,Shopping
+2023-02-27,Micro UPI Debit Test,Micro UPI Debit Test,-0.01,transfer,transfers,Micro UPI Debit Test Micro UPI Debit Test,Other
+2023-02-23,Barnes & Noble Book,Barnes & Noble,-18.25,debit,shopping,Barnes & Noble Barnes & Noble Book,Shopping
+2023-02-06,California Lottery Payout,California Lottery,1000000.0,credit,income,California Lottery California Lottery Payout,Income
+2023-02-25,Munich Rent Payment,GreenLeaf Apartments,-1500.0,payment,housing,GreenLeaf Apartments Munich Rent Payment,Other
+2023-02-15,Micro Deposit Test,Micro Deposit Test,0.01,deposit,income,Micro Deposit Test Micro Deposit Test,Income
+2023-02-13,CVS Pharmacy Purchase,CVS Pharmacy,-63.25,debit,shopping,CVS Pharmacy CVS Pharmacy Purchase,Shopping
+2023-02-20,Salary Payment BigTech UK,BigTech UK,2112.5,credit,income,BigTech UK Salary Payment BigTech UK,Income
+2023-02-02,Shell Gas Station,Shell,-23.75,debit,transportation,Shell Shell Gas Station,Transportation
+2023-02-14,Best Buy Electronics,Best Buy,-210.0,debit,shopping,Best Buy Best Buy Electronics,Shopping
+2023-02-06,Spotify Canada Subscription,Spotify,-9.99,debit,entertainment,Spotify Spotify Canada Subscription,Entertainment
+2023-02-16,Uber Eats Food Delivery,Uber Eats,-17.25,debit,dining,Uber Eats Uber Eats Food Delivery,Dining
+2023-02-08,Test UPI Transfer,Test UPI Transfer,-0.99,transfer,transfers,Test UPI Transfer Test UPI Transfer,Other
+2023-02-12,Salary Payment EuroTech,EuroTech,2200.0,deposit,income,EuroTech Salary Payment EuroTech,Income
+2023-02-27,Trader Joe's Groceries,Trader Joe's,-42.5,debit,groceries,Trader Joe's Trader Joe's Groceries,Groceries
+2023-02-22,IRS Tax Refund,IRS,99.99,refund,income,IRS IRS Tax Refund,Income
+2023-02-18,Hulu Annual Subscription,Hulu,-79.99,debit,entertainment,Hulu Hulu Annual Subscription,Entertainment
+2023-02-21,Dust Test Transaction,Dust Test Transaction,-0.0001,other,uncategorized,Dust Test Transaction Dust Test Transaction,Other
+2023-02-09,Planet Fitness Membership,Planet Fitness,-77.77,payment,entertainment,Planet Fitness Planet Fitness Membership,Entertainment
+2023-02-13,Target Home Supplies,Target,-55.05,debit,shopping,Target Target Home Supplies,Shopping
+2023-02-11,Tesla Motors Down Payment,Tesla Motors,-500.0,debit,transportation,Tesla Motors Tesla Motors Down Payment,Transportation
+2023-02-03,AT&T Internet Bill,AT&T,-44.44,payment,utilities,AT&T AT&T Internet Bill,Utilities
+2023-02-22,Walgreens Pharmacy,Walgreens,-75.0,debit,shopping,Walgreens Walgreens Pharmacy,Shopping
+2023-02-17,Progressive Insurance Payment,Progressive,-158.25,payment,insurance,Progressive Progressive Insurance Payment,Other
+2023-02-16,Amazon Gift Card Reload,Amazon US,25.0,deposit,income,Amazon US Amazon Gift Card Reload,Income
+2023-02-07,In-N-Out Burger,In-N-Out,-13.45,debit,dining,In-N-Out In-N-Out Burger,Dining
+2023-02-05,Salary Payment SydneyTech,SydneyTech,3000.0,credit,income,SydneyTech Salary Payment SydneyTech,Income
+2023-02-10,Costa Coffee Purchase,Costa Coffee,-17.99,debit,dining,Costa Coffee Costa Coffee Purchase,Dining
+2023-02-24,Disney+ Subscription,Disney+,-39.99,debit,entertainment,Disney+ Disney+ Subscription,Entertainment
+2023-02-26,PG&E Electricity Bill,PG&E,-120.0,payment,utilities,PG&E PG&E Electricity Bill,Utilities
+2023-02-18,Chase Card Annual Fee,Chase Bank,-200.0,fee,bank_fees,Chase Bank Chase Card Annual Fee,Other
+2023-02-20,Amazon Prime Subscription,Amazon US,-27.99,debit,shopping,Amazon US Amazon Prime Subscription,Shopping
+2023-02-28,Micro Deposit Test,Micro Deposit Test,-0.01,deposit,income,Micro Deposit Test Micro Deposit Test,Income
+2023-08-31,Payroll deposit,Acme Corp,2500.0,deposit,income,Acme Corp Payroll deposit,Income
+2023-09-02,Monthly streaming subscription,Netflix,-79.99,debit,entertainment,Netflix Monthly streaming subscription,Entertainment
+2023-09-03,Whole Foods Market,Whole Foods,-112.5,debit,groceries,Whole Foods Whole Foods Market,Groceries
+2023-09-01,Rent payment for September,GreenLeaf Apartments,-1500.0,payment,housing,GreenLeaf Apartments Rent payment for September,Other
+2023-08-30,Gas bill payment,Pacific Gas & Electric,-60.0,payment,utilities,Pacific Gas & Electric Gas bill payment,Utilities
+2023-09-04,Amazon UK order 3541,Amazon UK,-32.75,debit,shopping,Amazon UK Amazon UK order 3541,Shopping
+2023-09-07,Spotify subscription,Spotify,-9.99,debit,entertainment,Spotify Spotify subscription,Entertainment
+2023-09-08,Dinner at The Grill House,The Grill House,-25.5,debit,dining,The Grill House Dinner at The Grill House,Dining
+2023-09-09,Salary for September,Finanz AG,1500.0,credit,income,Finanz AG Salary for September,Income
+2023-09-10,ATM withdrawal fee,Chase Bank,-2.5,fee,bank_fees,Chase Bank ATM withdrawal fee,Other
+2023-09-11,Grocery store purchase,Trader Joe's,-78.2,debit,groceries,Trader Joe's Grocery store purchase,Groceries
+2023-09-12,Monthly gym membership,Anytime Fitness,-45.0,payment,entertainment,Anytime Fitness Monthly gym membership,Entertainment
+2023-09-13,Coffee at Blue Bottle,Blue Bottle Coffee,-15.0,debit,dining,Blue Bottle Coffee Coffee at Blue Bottle,Dining
+2023-09-14,Monthly salary,Redwood Media,1200.0,deposit,income,Redwood Media Monthly salary,Income
+2023-09-15,Auto insurance premium,StateFarm,-120.0,payment,insurance,StateFarm Auto insurance premium,Other
+2023-09-15,IKEA furniture purchase,IKEA,-980.0,debit,shopping,IKEA IKEA furniture purchase,Shopping
+2023-09-16,Bank service fee,Wells Fargo,-3.5,fee,bank_fees,Wells Fargo Bank service fee,Other
+2023-09-17,Target store shopping,Target,-88.65,debit,shopping,Target Target store shopping,Shopping
+2023-09-17,Hydro bill payment,Toronto Hydro,-130.0,payment,utilities,Toronto Hydro Hydro bill payment,Utilities
+2023-09-18,Flight ticket to Denver,Delta Airlines,-420.0,debit,travel,Delta Airlines Flight ticket to Denver,Other
+2023-09-18,Returned shoes refund,Nike,95.0,refund,shopping,Nike Returned shoes refund,Shopping
+2023-09-20,Micro deposit for verification,Micro deposit for verification,-0.01,deposit,income,Micro deposit for verification Micro deposit for verification,Income
+2023-09-21,Plaid test credit,Plaid,0.01,credit,income,Plaid Plaid test credit,Income
+2023-09-22,Monthly subscription payment,HBO Max,-29.99,debit,entertainment,HBO Max Monthly subscription payment,Entertainment
+2023-09-23,Refund - overpayment,Amazon US,105.0,refund,shopping,Amazon US Refund - overpayment,Shopping
+2023-09-24,Salary - September,OzTech Pty,3300.0,credit,income,OzTech Pty Salary - September,Income
+2023-09-25,Uber ride downtown,Uber,-49.99,debit,transportation,Uber Uber ride downtown,Transportation
+2023-09-26,Plaid test debit,Plaid,-0.0001,debit,uncategorized,Plaid Plaid test debit,Other
+2023-09-27,Car payment,Tesla Motors,-200.0,payment,transportation,Tesla Motors Car payment,Transportation
+2023-09-28,Lunch at Chipotle,Chipotle,-13.49,debit,dining,Chipotle Lunch at Chipotle,Dining
+2023-09-29,Tax refund,IRS,125.0,refund,income,IRS Tax refund,Income
+2023-09-29,Down payment for car,Honda Canada,-3500.0,debit,transportation,Honda Canada Down payment for car,Transportation
+2023-09-30,Lottery winnings,California Lottery,5000.0,credit,income,California Lottery Lottery winnings,Income
+2023-10-01,Monthly phone bill,Verizon Wireless,-75.0,payment,utilities,Verizon Wireless Monthly phone bill,Utilities
+2023-10-02,Bookstore purchase,Barnes & Noble,-34.2,debit,shopping,Barnes & Noble Bookstore purchase,Shopping
+2023-10-03,iTunes subscription,Apple,-99.99,debit,entertainment,Apple iTunes subscription,Entertainment
+2023-10-03,Coffee at Starbucks,Starbucks,-17.25,debit,dining,Starbucks Coffee at Starbucks,Dining
+2023-10-04,Micro deposit verification,Micro deposit verification,0.01,deposit,income,Micro deposit verification Micro deposit verification,Income
+2023-10-05,Online clothing order,Zara,-220.0,debit,shopping,Zara Online clothing order,Shopping
+2023-10-06,Micro deposit test,Micro deposit test,0.01,deposit,income,Micro deposit test Micro deposit test,Income
+2023-10-07,Laptop purchase,Currys PC World,-599.99,debit,shopping,Currys PC World Laptop purchase,Shopping
+2023-10-08,Salary credited,HCL Technologies,2700.0,credit,income,HCL Technologies Salary credited,Income
+2023-10-09,Electric bill payment,ConEdison,-65.0,payment,utilities,ConEdison Electric bill payment,Utilities
+2023-10-09,Micro debit verification,Micro debit verification,-0.01,debit,uncategorized,Micro debit verification Micro debit verification,Other
+2023-10-10,Micro deposit for test,Micro deposit for test,0.0099,deposit,income,Micro deposit for test Micro deposit for test,Income
+2023-10-11,Home rent payment,Sunset Realty,-3200.0,payment,housing,Sunset Realty Home rent payment,Other
+2023-10-12,Disney+ monthly,Disney+,-39.99,debit,entertainment,Disney+ Disney+ monthly,Entertainment
+2023-10-13,Coffee at Peet's,Peet's Coffee,-8.75,debit,dining,Peet's Coffee Coffee at Peet's,Dining
+2023-10-13,Rent payment,Berlin Apartments,-950.0,payment,housing,Berlin Apartments Rent payment,Other
+2023-10-14,Weekly grocery shopping,Safeway,-72.85,debit,groceries,Safeway Weekly grocery shopping,Groceries
+2022-08-05,Whole Foods grocery purchase,Whole Foods,-120.35,debit,groceries,Whole Foods Whole Foods grocery purchase,Groceries
+2022-08-01,August Salary,Microsoft Corp,2500.0,credit,income,Microsoft Corp August Salary,Income
+2022-08-02,Netflix monthly subscription,Netflix,-59.99,debit,entertainment,Netflix Netflix monthly subscription,Entertainment
+2022-08-08,Seattle City Light bill payment,Seattle City Light,-89.5,payment,utilities,Seattle City Light Seattle City Light bill payment,Utilities
+2022-08-09,Starbucks coffee,Starbucks,-15.25,debit,dining,Starbucks Starbucks coffee,Dining
+2022-08-10,Rent for August,GreenLeaf Apartments,-1200.0,payment,housing,GreenLeaf Apartments Rent for August,Other
+2022-08-13,Micro deposit verification,Micro deposit verification,0.01,deposit,income,Micro deposit verification Micro deposit verification,Income
+2022-08-15,Metro transit card reload,Sound Transit,-25.0,debit,transportation,Sound Transit Metro transit card reload,Transportation
+2022-08-17,London Underground ride,TfL,-7.5,debit,transportation,TfL London Underground ride,Transportation
+2022-08-18,IRS tax refund,Internal Revenue Service,5000.0,refund,income,Internal Revenue Service IRS tax refund,Income
+2022-08-20,Amazon book order,Amazon US,-35.75,debit,shopping,Amazon US Amazon book order,Shopping
+2022-08-21,Spotify monthly subscription,Spotify,-52.0,debit,entertainment,Spotify Spotify monthly subscription,Entertainment
+2022-08-21,Utility bill payment,Toronto Hydro,-220.0,payment,utilities,Toronto Hydro Utility bill payment,Utilities
+2022-08-22,Target household shopping,Target,-78.95,debit,shopping,Target Target household shopping,Shopping
+2022-08-25,Uber ride downtown,Uber,-18.99,debit,transportation,Uber Uber ride downtown,Transportation
+2022-08-26,Munich utilities,SWM Services,-90.6,payment,utilities,SWM Services Munich utilities,Utilities
+2022-08-27,Plaid test deposit,Plaid test deposit,0.01,deposit,income,Plaid test deposit Plaid test deposit,Income
+2022-08-28,Gym membership monthly fee,Anytime Fitness,-50.0,debit,entertainment,Anytime Fitness Gym membership monthly fee,Entertainment
+2022-08-29,London rent payment,Thames Residences,-110.0,payment,housing,Thames Residences London rent payment,Other
+2022-08-29,Micro deposit verification,Micro deposit verification,1.0,deposit,income,Micro deposit verification Micro deposit verification,Income
+2022-08-29,Sydney Opal card reload,NSW Transport,-28.7,debit,transportation,NSW Transport Sydney Opal card reload,Transportation
+2022-09-01,Progressive auto insurance monthly premium,Progressive Insurance,-120.0,payment,insurance,Progressive Insurance Progressive auto insurance monthly premium,Other
+2022-09-02,ATM withdrawal fee,Chase Bank,-1.99,fee,bank_fees,Chase Bank ATM withdrawal fee,Other
+2022-09-03,Berlin gym membership,McFIT,-220.0,debit,entertainment,McFIT Berlin gym membership,Entertainment
+2022-09-03,Lyft ride airport,Lyft,-14.25,debit,transportation,Lyft Lyft ride airport,Transportation
+2022-09-05,Amazon electronics order,Amazon US,-99.0,debit,shopping,Amazon US Amazon electronics order,Shopping
+2022-09-06,California Lottery winnings,California Lottery,200000.0,credit,income,California Lottery California Lottery winnings,Income
+2022-09-06,Bus ticket,King County Metro,-13.5,debit,transportation,King County Metro Bus ticket,Transportation
+2022-09-08,Account dust adjustment,Account dust adjustment,-0.0001,other,uncategorized,Account dust adjustment Account dust adjustment,Other
+2022-09-09,Tesla Motors down payment,Tesla Motors,-350.0,debit,transportation,Tesla Motors Tesla Motors down payment,Transportation
+2022-09-12,Salary September,SAP AG,2500.0,credit,income,SAP AG Salary September,Income
+2022-09-13,Amazon UK order,Amazon UK,-75.5,debit,shopping,Amazon UK Amazon UK order,Shopping
+2022-09-14,Sydney rent transfer,Sydney Rentals,-1100.0,payment,housing,Sydney Rentals Sydney rent transfer,Other
+2022-09-15,McDonald's lunch,McDonald's,-12.0,debit,dining,McDonald's McDonald's lunch,Dining
+2022-09-15,Barnes & Noble book purchase,Barnes & Noble,-37.45,debit,shopping,Barnes & Noble Barnes & Noble book purchase,Shopping
+2022-09-16,Bank test transaction,Bank test transaction,-0.99,other,uncategorized,Bank test transaction Bank test transaction,Other
+2022-09-17,StateFarm car insurance,StateFarm,-85.0,payment,insurance,StateFarm StateFarm car insurance,Other
+2022-09-18,Amazon refund for return,Amazon US,75.0,refund,shopping,Amazon US Amazon refund for return,Shopping
+2022-09-20,Spotify family subscription,Spotify,-45.0,debit,entertainment,Spotify Spotify family subscription,Entertainment
+2022-09-21,Chase credit card payment,Chase Bank,-500.0,transfer,transfers,Chase Bank Chase credit card payment,Other
+2022-09-22,Trader Joe's grocery,Trader Joe's,-25.75,debit,groceries,Trader Joe's Trader Joe's grocery,Groceries
+2022-09-23,Seattle Art Museum visit,Seattle Art Museum,-19.8,debit,entertainment,Seattle Art Museum Seattle Art Museum visit,Entertainment
+2022-09-24,Chipotle Mexican Grill,Chipotle,-16.5,debit,dining,Chipotle Chipotle Mexican Grill,Dining
+2022-09-25,CVS Pharmacy,CVS,-25.0,debit,shopping,CVS CVS Pharmacy,Shopping
+2022-09-26,QFC grocery,QFC,-200.0,debit,groceries,QFC QFC grocery,Groceries
+2022-09-27,Used car purchase,AutoNation,-3500.0,debit,transportation,AutoNation Used car purchase,Transportation
+2022-09-28,Bank micro deposit,Bank micro deposit,1.0,deposit,income,Bank micro deposit Bank micro deposit,Income
+2022-09-29,Verizon monthly mobile bill,Verizon Wireless,-65.0,payment,utilities,Verizon Wireless Verizon monthly mobile bill,Utilities
+2022-09-30,Bank fee for statement,Bank of America,-3.0,fee,bank_fees,Bank of America Bank fee for statement,Other
+2022-09-30,Costco groceries,Costco,-85.0,debit,groceries,Costco Costco groceries,Groceries
+2024-05-03,Online purchase at Amazon US,Amazon US,-74.5,debit,shopping,Amazon US Online purchase at Amazon US,Shopping
+2024-05-01,Direct deposit payroll,Initech Corp,2500.0,credit,income,Initech Corp Direct deposit payroll,Income
+2024-04-29,Monthly electric bill payment,Austin Energy,-129.89,payment,utilities,Austin Energy Monthly electric bill payment,Utilities
+2024-05-02,Refund for returned item,Amazon US,51.25,refund,shopping,Amazon US Refund for returned item,Shopping
+2024-05-05,Coffee shop purchase,Starbucks,-13.2,debit,dining,Starbucks Coffee shop purchase,Dining
+2024-05-07,Whole Foods grocery store,Whole Foods,-67.49,debit,groceries,Whole Foods Whole Foods grocery store,Groceries
+2024-05-01,Spotify monthly subscription,Spotify,-35.0,payment,entertainment,Spotify Spotify monthly subscription,Entertainment
+2024-05-03,Monthly rent payment,GreenLeaf Apartments,-1800.0,payment,housing,GreenLeaf Apartments Monthly rent payment,Other
+2024-04-30,Uber ride to airport,Uber,-62.15,debit,transportation,Uber Uber ride to airport,Transportation
+2024-05-04,Dinner at Italian Bistro,Italian Bistro,-42.0,debit,dining,Italian Bistro Dinner at Italian Bistro,Dining
+2024-05-01,Netflix monthly subscription,Netflix,-9.99,debit,entertainment,Netflix Netflix monthly subscription,Entertainment
+2024-05-04,Shopping at Argos,Argos,-109.5,debit,shopping,Argos Shopping at Argos,Shopping
+2024-05-02,Salary credited by employer,Siemens AG,2000.0,credit,income,Siemens AG Salary credited by employer,Income
+2024-05-05,Rent paid to landlord,Hausverwaltung Müller,-450.0,payment,housing,Hausverwaltung Müller Rent paid to landlord,Other
+2024-05-06,ATM withdrawal fee,Chase Bank,-2.5,fee,bank_fees,Chase Bank ATM withdrawal fee,Other
+2024-05-03,Auto insurance premium,StateFarm,-82.16,payment,insurance,StateFarm Auto insurance premium,Other
+2024-05-04,Movie theater ticket,AMC Theatres,-15.37,debit,entertainment,AMC Theatres Movie theater ticket,Entertainment
+2024-05-05,Flight to New York,Delta Airlines,-188.22,debit,travel,Delta Airlines Flight to New York,Other
+2024-05-06,Micro deposit for account verification,Micro deposit for account verification,0.01,deposit,income,Micro deposit for account verification Micro deposit for account verification,Income
+2024-05-08,Test transaction,Plaid,-0.99,other,uncategorized,Plaid Test transaction,Other
+2024-05-01,IRS tax refund,IRS,4500.0,refund,income,IRS IRS tax refund,Income
+2024-05-07,Car payment debit,Tesla Motors,-1200.0,debit,transportation,Tesla Motors Car payment debit,Transportation
+2024-05-01,Uber ride Sydney,Uber,-35.0,debit,transportation,Uber Uber ride Sydney,Transportation
+2024-05-10,Micro deposit test,Micro deposit test,0.0091,deposit,income,Micro deposit test Micro deposit test,Income
+2024-05-09,Monthly salary payment,Maple Leaf Inc.,3000.0,credit,income,Maple Leaf Inc. Monthly salary payment,Income
+2024-05-11,Appliance purchase MediaMarkt,MediaMarkt,-299.99,debit,shopping,MediaMarkt Appliance purchase MediaMarkt,Shopping
+2024-05-13,Refund for returned shoes,JD Sports,19.0,refund,shopping,JD Sports Refund for returned shoes,Shopping
+2024-05-09,Dining at Berlin Cafe,Berlin Cafe,-89.0,debit,dining,Berlin Cafe Dining at Berlin Cafe,Dining
+2024-05-13,Lottery winnings,California Lottery,1000000.0,credit,income,California Lottery Lottery winnings,Income
+2024-05-02,Monthly gym membership,Gold's Gym,-75.0,payment,entertainment,Gold's Gym Monthly gym membership,Entertainment
+2024-05-12,Bank ATM fee,RBC Bank,-15.0,fee,bank_fees,RBC Bank Bank ATM fee,Other
+2024-05-13,Micro deposit from Plaid,Plaid,0.01,deposit,income,Plaid Micro deposit from Plaid,Income
+2024-05-14,Dust transaction,Dust transaction,-0.0001,other,uncategorized,Dust transaction Dust transaction,Other
+2024-05-16,Grocery shopping Safeway,Safeway,-49.95,debit,groceries,Safeway Grocery shopping Safeway,Groceries
+2024-05-15,Hotel booking London,Holiday Inn,-178.0,debit,travel,Holiday Inn Hotel booking London,Other
+2024-05-15,Streaming Hulu subscription,Hulu,-29.99,payment,entertainment,Hulu Streaming Hulu subscription,Entertainment
+2024-05-14,Dinner at Sushi Place,Sushi Place,-54.2,debit,dining,Sushi Place Dinner at Sushi Place,Dining
+2024-05-18,ATM cash withdrawal,ATM cash withdrawal,-100.0,withdrawal,uncategorized,ATM cash withdrawal ATM cash withdrawal,Other
+2024-05-19,Transfer to another account,Transfer to another account,-200.0,transfer,transfers,Transfer to another account Transfer to another account,Other
+2024-05-18,UPI transfer micro,UPI transfer micro,-0.01,transfer,transfers,UPI transfer micro UPI transfer micro,Other
+2024-05-18,Test credit micro deposit,Test credit micro deposit,0.01,deposit,income,Test credit micro deposit Test credit micro deposit,Income
+2024-05-19,Refund travel cancellation,Delta Airlines,21.75,refund,travel,Delta Airlines Refund travel cancellation,Other
+2024-05-19,Electric bill payment,Seattle City Light,-65.5,payment,utilities,Seattle City Light Electric bill payment,Utilities
+2024-05-20,Flight booking Melbourne,Qantas,-120.0,debit,travel,Qantas Flight booking Melbourne,Other
+2024-05-22,Streaming Disney+ monthly,Disney+,-62.0,payment,entertainment,Disney+ Streaming Disney+ monthly,Entertainment
+2024-05-21,Coffee shop Austin,Summer Moon,-7.25,debit,dining,Summer Moon Coffee shop Austin,Dining
+2024-05-22,Apple Music subscription,Apple,-9.99,payment,entertainment,Apple Apple Music subscription,Entertainment
+2024-05-23,Dinner at BBQ Joint,BBQ Joint,-39.9,debit,dining,BBQ Joint Dinner at BBQ Joint,Dining
+2024-05-23,Test transaction Tokyo,Test,-0.05,other,uncategorized,Test Test transaction Tokyo,Other
+2024-05-24,Grocery shopping REWE,REWE,-43.9,debit,groceries,REWE Grocery shopping REWE,Groceries
+01/01/2018,Amazon,Amazon,11.11,debit,Shopping,Amazon,Shopping
+01/02/2018,Mortgage Payment,Mortgage Payment,1247.44,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+01/02/2018,Thai Restaurant,Thai Restaurant,24.22,debit,Restaurants,Thai Restaurant,Restaurants
+01/03/2018,Credit Card Payment,Credit Card Payment,2298.09,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+01/04/2018,Netflix,Netflix,11.76,debit,Movies & DVDs,Netflix,Movies & Dvds
+01/05/2018,American Tavern,American Tavern,25.85,debit,Restaurants,American Tavern,Restaurants
+01/06/2018,Hardware Store,Hardware Store,18.45,debit,Home Improvement,Hardware Store,Home Improvement
+01/08/2018,Gas Company,Gas Company,45.0,debit,Utilities,Gas Company,Utilities
+01/08/2018,Hardware Store,Hardware Store,15.38,debit,Home Improvement,Hardware Store,Home Improvement
+01/09/2018,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+01/10/2018,Phone Company,Phone Company,89.46,debit,Mobile Phone,Phone Company,Mobile Phone
+01/11/2018,Shell,Shell,34.87,debit,Gas & Fuel,Shell,Gas & Fuel
+01/11/2018,Grocery Store,Grocery Store,43.54,debit,Groceries,Grocery Store,Groceries
+01/12/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+01/13/2018,Pizza Place,Pizza Place,32.91,debit,Fast Food,Pizza Place,Fast Food
+01/13/2018,Amazon,Amazon,39.05,debit,Shopping,Amazon,Shopping
+01/15/2018,Grocery Store,Grocery Store,44.19,debit,Groceries,Grocery Store,Groceries
+01/15/2018,American Tavern,American Tavern,64.11,debit,Restaurants,American Tavern,Restaurants
+01/16/2018,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+01/16/2018,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+01/19/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+01/20/2018,Amazon,Amazon,50.21,debit,Shopping,Amazon,Shopping
+01/22/2018,Credit Card Payment,Credit Card Payment,554.99,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+01/22/2018,Credit Card Payment,Credit Card Payment,309.81,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+01/22/2018,Credit Card Payment,Credit Card Payment,554.99,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+01/22/2018,Hardware Store,Hardware Store,17.38,debit,Home Improvement,Hardware Store,Home Improvement
+01/23/2018,Credit Card Payment,Credit Card Payment,309.81,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+01/24/2018,Starbucks,Starbucks,3.0,debit,Coffee Shops,Starbucks,Coffee Shops
+01/25/2018,Internet Service Provider,Internet Service Provider,69.99,debit,Internet,Internet Service Provider,Internet
+01/29/2018,Shell,Shell,30.42,debit,Gas & Fuel,Shell,Gas & Fuel
+01/29/2018,Thai Restaurant,Thai Restaurant,25.0,debit,Restaurants,Thai Restaurant,Restaurants
+01/29/2018,Brunch Restaurant,Brunch Restaurant,17.62,debit,Restaurants,Brunch Restaurant,Restaurants
+02/01/2018,Grocery Store,Grocery Store,27.79,debit,Groceries,Grocery Store,Groceries
+02/01/2018,Amazon,Amazon,11.11,debit,Shopping,Amazon,Shopping
+02/02/2018,Mortgage Payment,Mortgage Payment,1247.44,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+02/02/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+02/03/2018,Japanese Restaurant,Japanese Restaurant,57.02,debit,Restaurants,Japanese Restaurant,Restaurants
+02/04/2018,Netflix,Netflix,11.76,debit,Movies & DVDs,Netflix,Movies & Dvds
+02/05/2018,Credit Card Payment,Credit Card Payment,145.14,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+02/06/2018,Credit Card Payment,Credit Card Payment,154.13,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+02/07/2018,Credit Card Payment,Credit Card Payment,154.13,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+02/07/2018,Gas Company,Gas Company,65.0,debit,Utilities,Gas Company,Utilities
+02/09/2018,Barbershop,Barbershop,30.0,debit,Haircut,Barbershop,Other
+02/09/2018,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+02/10/2018,Bojangles,Bojangles,10.66,debit,Fast Food,Bojangles,Fast Food
+02/11/2018,Fancy Restaurant,Fancy Restaurant,106.8,debit,Restaurants,Fancy Restaurant,Restaurants
+02/12/2018,Shell,Shell,36.47,debit,Gas & Fuel,Shell,Gas & Fuel
+02/12/2018,Phone Company,Phone Company,89.52,debit,Mobile Phone,Phone Company,Mobile Phone
+02/14/2018,Brewing Company,Brewing Company,14.0,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+02/15/2018,American Tavern,American Tavern,10.0,debit,Restaurants,American Tavern,Restaurants
+02/15/2018,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+02/16/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+02/16/2018,Brunch Restaurant,Brunch Restaurant,8.0,debit,Restaurants,Brunch Restaurant,Restaurants
+02/16/2018,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+02/20/2018,Grocery Store,Grocery Store,35.95,debit,Groceries,Grocery Store,Groceries
+02/20/2018,Mexican Restaurant,Mexican Restaurant,23.51,debit,Restaurants,Mexican Restaurant,Restaurants
+02/21/2018,Starbucks,Starbucks,2.0,debit,Coffee Shops,Starbucks,Coffee Shops
+02/22/2018,Starbucks,Starbucks,4.0,debit,Coffee Shops,Starbucks,Coffee Shops
+02/26/2018,Credit Card Payment,Credit Card Payment,765.37,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+02/26/2018,Credit Card Payment,Credit Card Payment,156.11,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+02/26/2018,Credit Card Payment,Credit Card Payment,765.37,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+02/26/2018,Internet Service Provider,Internet Service Provider,74.99,debit,Internet,Internet Service Provider,Internet
+02/26/2018,American Tavern,American Tavern,85.52,debit,Restaurants,American Tavern,Restaurants
+02/26/2018,Gas Station,Gas Station,32.21,debit,Gas & Fuel,Gas Station,Gas & Fuel
+02/27/2018,Credit Card Payment,Credit Card Payment,156.11,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+03/01/2018,Grocery Store,Grocery Store,32.07,debit,Groceries,Grocery Store,Groceries
+03/01/2018,Amazon,Amazon,13.13,debit,Shopping,Amazon,Shopping
+03/02/2018,Mortgage Payment,Mortgage Payment,1247.44,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+03/02/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+03/03/2018,Grocery Store,Grocery Store,23.74,debit,Groceries,Grocery Store,Groceries
+03/04/2018,Grocery Store,Grocery Store,10.69,debit,Groceries,Grocery Store,Groceries
+03/04/2018,Netflix,Netflix,11.76,debit,Movies & DVDs,Netflix,Movies & Dvds
+03/04/2018,BBQ Restaurant,BBQ Restaurant,42.24,debit,Restaurants,BBQ Restaurant,Restaurants
+03/05/2018,Starbucks,Starbucks,3.0,debit,Coffee Shops,Starbucks,Coffee Shops
+03/05/2018,Credit Card Payment,Credit Card Payment,761.59,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+03/05/2018,Credit Card Payment,Credit Card Payment,761.59,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+03/07/2018,Starbucks,Starbucks,3.5,debit,Coffee Shops,Starbucks,Coffee Shops
+03/08/2018,BP,BP,34.9,debit,Gas & Fuel,BP,Gas & Fuel
+03/08/2018,Gas Company,Gas Company,52.0,debit,Utilities,Gas Company,Utilities
+03/09/2018,Grocery Store,Grocery Store,20.72,debit,Groceries,Grocery Store,Groceries
+03/09/2018,Grocery Store,Grocery Store,5.09,debit,Groceries,Grocery Store,Groceries
+03/09/2018,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+03/12/2018,Grocery Store,Grocery Store,19.35,debit,Groceries,Grocery Store,Groceries
+03/12/2018,Phone Company,Phone Company,89.52,debit,Mobile Phone,Phone Company,Mobile Phone
+03/13/2018,Amazon,Amazon,45.75,debit,Shopping,Amazon,Shopping
+03/14/2018,Grocery Store,Grocery Store,22.5,debit,Groceries,Grocery Store,Groceries
+03/14/2018,Brunch Restaurant,Brunch Restaurant,8.49,debit,Restaurants,Brunch Restaurant,Restaurants
+03/15/2018,Starbucks,Starbucks,3.5,debit,Coffee Shops,Starbucks,Coffee Shops
+03/15/2018,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+03/16/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+03/17/2018,Brewing Company,Brewing Company,19.5,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+03/17/2018,Pizza Place,Pizza Place,23.34,debit,Fast Food,Pizza Place,Fast Food
+03/19/2018,Mediterranean Restaurant,Mediterranean Restaurant,36.48,debit,Restaurants,Mediterranean Restaurant,Restaurants
+03/19/2018,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+03/20/2018,Amazon,Amazon,14.97,debit,Shopping,Amazon,Shopping
+03/22/2018,BP,BP,30.55,debit,Gas & Fuel,BP,Gas & Fuel
+03/23/2018,Credit Card Payment,Credit Card Payment,559.91,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+03/23/2018,Credit Card Payment,Credit Card Payment,559.91,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+03/23/2018,Grocery Store,Grocery Store,11.76,debit,Groceries,Grocery Store,Groceries
+03/26/2018,Internet Service Provider,Internet Service Provider,74.99,debit,Internet,Internet Service Provider,Internet
+03/28/2018,Grocery Store,Grocery Store,16.06,debit,Groceries,Grocery Store,Groceries
+03/28/2018,Pizza Place,Pizza Place,24.98,debit,Restaurants,Pizza Place,Restaurants
+03/29/2018,Steakhouse,Steakhouse,17.64,debit,Restaurants,Steakhouse,Restaurants
+03/30/2018,Grocery Store,Grocery Store,9.09,debit,Groceries,Grocery Store,Groceries
+03/30/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+03/31/2018,Belgian Restaurant,Belgian Restaurant,38.32,debit,Restaurants,Belgian Restaurant,Restaurants
+03/31/2018,Chili's,Chili's,24.74,debit,Restaurants,Chili's,Restaurants
+03/31/2018,Greek Restaurant,Greek Restaurant,41.16,debit,Restaurants,Greek Restaurant,Restaurants
+04/01/2018,Grocery Store,Grocery Store,80.79,debit,Groceries,Grocery Store,Groceries
+04/01/2018,Brewing Company,Brewing Company,59.48,debit,Restaurants,Brewing Company,Restaurants
+04/01/2018,Amazon,Amazon,13.13,debit,Shopping,Amazon,Shopping
+04/02/2018,Credit Card Payment,Credit Card Payment,817.14,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/02/2018,Credit Card Payment,Credit Card Payment,817.14,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/02/2018,Grocery Store,Grocery Store,82.36,debit,Groceries,Grocery Store,Groceries
+04/02/2018,Hardware Store,Hardware Store,13.89,debit,Home Improvement,Hardware Store,Home Improvement
+04/02/2018,Mortgage Payment,Mortgage Payment,1247.44,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+04/03/2018,Amazon Video,Amazon Video,6.41,debit,Movies & DVDs,Amazon Video,Movies & Dvds
+04/04/2018,Credit Card Payment,Credit Card Payment,363.08,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/04/2018,Credit Card Payment,Credit Card Payment,363.08,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/04/2018,Netflix,Netflix,11.76,debit,Movies & DVDs,Netflix,Movies & Dvds
+04/06/2018,Chevron,Chevron,4.58,debit,Gas & Fuel,Chevron,Gas & Fuel
+04/06/2018,Tiny Deli,Tiny Deli,9.76,debit,Restaurants,Tiny Deli,Restaurants
+04/08/2018,Irish Pub,Irish Pub,22.0,debit,Restaurants,Irish Pub,Restaurants
+04/09/2018,Blue Sky Market,Blue Sky Market,6.48,debit,Groceries,Blue Sky Market,Groceries
+04/09/2018,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+04/09/2018,Gas Company,Gas Company,30.0,debit,Utilities,Gas Company,Utilities
+04/11/2018,Phone Company,Phone Company,89.52,debit,Mobile Phone,Phone Company,Mobile Phone
+04/12/2018,Starbucks,Starbucks,7.0,debit,Coffee Shops,Starbucks,Coffee Shops
+04/12/2018,Barbershop,Barbershop,30.0,debit,Haircut,Barbershop,Other
+04/13/2018,BP,BP,37.98,debit,Gas & Fuel,BP,Gas & Fuel
+04/13/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+04/13/2018,American Tavern,American Tavern,10.66,debit,Restaurants,American Tavern,Restaurants
+04/14/2018,Hardware Store,Hardware Store,11.61,debit,Home Improvement,Hardware Store,Home Improvement
+04/14/2018,American Tavern,American Tavern,41.0,debit,Restaurants,American Tavern,Restaurants
+04/16/2018,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+04/16/2018,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+04/18/2018,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+04/20/2018,Thai Restaurant,Thai Restaurant,24.22,debit,Restaurants,Thai Restaurant,Restaurants
+04/21/2018,Grocery Store,Grocery Store,4.32,debit,Groceries,Grocery Store,Groceries
+04/21/2018,American Tavern,American Tavern,35.15,debit,Restaurants,American Tavern,Restaurants
+04/22/2018,Grocery Store,Grocery Store,21.32,debit,Groceries,Grocery Store,Groceries
+04/23/2018,Hardware Store,Hardware Store,42.7,debit,Home Improvement,Hardware Store,Home Improvement
+04/24/2018,Hardware Store,Hardware Store,224.7,debit,Home Improvement,Hardware Store,Home Improvement
+04/24/2018,Amazon,Amazon,41.34,debit,Shopping,Amazon,Shopping
+04/25/2018,Hardware Store,Hardware Store,210.79,debit,Home Improvement,Hardware Store,Home Improvement
+04/25/2018,Internet Service Provider,Internet Service Provider,74.99,debit,Internet,Internet Service Provider,Internet
+04/26/2018,Credit Card Payment,Credit Card Payment,769.72,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/26/2018,Credit Card Payment,Credit Card Payment,1216.94,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/26/2018,Credit Card Payment,Credit Card Payment,1216.94,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/27/2018,Credit Card Payment,Credit Card Payment,769.72,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/27/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+04/28/2018,Grocery Store,Grocery Store,22.98,debit,Groceries,Grocery Store,Groceries
+04/29/2018,QuikTrip,QuikTrip,39.0,debit,Gas & Fuel,QuikTrip,Gas & Fuel
+04/29/2018,Grocery Store,Grocery Store,51.05,debit,Groceries,Grocery Store,Groceries
+04/29/2018,Hardware Store,Hardware Store,68.47,debit,Home Improvement,Hardware Store,Home Improvement
+04/30/2018,Grocery Store,Grocery Store,5.09,debit,Groceries,Grocery Store,Groceries
+05/01/2018,Amazon,Amazon,13.13,debit,Shopping,Amazon,Shopping
+05/02/2018,Mortgage Payment,Mortgage Payment,1247.44,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+05/03/2018,Amazon,Amazon,49.72,debit,Shopping,Amazon,Shopping
+05/04/2018,Grocery Store,Grocery Store,42.23,debit,Groceries,Grocery Store,Groceries
+05/04/2018,Netflix,Netflix,11.76,debit,Movies & DVDs,Netflix,Movies & Dvds
+05/05/2018,Bojangles,Bojangles,7.27,debit,Fast Food,Bojangles,Fast Food
+05/05/2018,Pizza Place,Pizza Place,20.52,debit,Fast Food,Pizza Place,Fast Food
+05/06/2018,Hardware Store,Hardware Store,22.37,debit,Home Improvement,Hardware Store,Home Improvement
+05/06/2018,Amazon,Amazon,117.69,debit,Shopping,Amazon,Shopping
+05/09/2018,Credit Card Payment,Credit Card Payment,601.4,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+05/09/2018,Credit Card Payment,Credit Card Payment,601.4,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+05/09/2018,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+05/09/2018,Gas Company,Gas Company,30.0,debit,Utilities,Gas Company,Utilities
+05/10/2018,Phone Company,Phone Company,111.18,debit,Mobile Phone,Phone Company,Mobile Phone
+05/11/2018,Grocery Store,Grocery Store,57.32,debit,Groceries,Grocery Store,Groceries
+05/11/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+05/11/2018,Mike's Construction Co.,Mike's Construction Co.,8000.0,debit,Home Improvement,Mike's Construction Co.,Home Improvement
+05/12/2018,Liquor Store,Liquor Store,27.77,debit,Alcohol & Bars,Liquor Store,Alcohol & Bars
+05/12/2018,Shell,Shell,33.3,debit,Gas & Fuel,Shell,Gas & Fuel
+05/12/2018,Fancy Restaurant,Fancy Restaurant,78.0,debit,Restaurants,Fancy Restaurant,Restaurants
+05/14/2018,Grocery Store,Grocery Store,67.63,debit,Groceries,Grocery Store,Groceries
+05/15/2018,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+05/17/2018,Barbershop,Barbershop,29.0,debit,Haircut,Barbershop,Other
+05/17/2018,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+05/18/2018,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+05/18/2018,Amazon,Amazon,6.41,debit,Shopping,Amazon,Shopping
+05/19/2018,Credit Card Payment,Credit Card Payment,207.08,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+05/19/2018,Grocery Store,Grocery Store,31.0,debit,Groceries,Grocery Store,Groceries
+05/19/2018,Greek Restaurant,Greek Restaurant,23.26,debit,Restaurants,Greek Restaurant,Restaurants
+05/21/2018,Credit Card Payment,Credit Card Payment,283.07,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+05/21/2018,Thai Restaurant,Thai Restaurant,26.04,debit,Restaurants,Thai Restaurant,Restaurants
+05/21/2018,Amazon,Amazon,32.5,debit,Shopping,Amazon,Shopping
+05/22/2018,Credit Card Payment,Credit Card Payment,283.07,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+05/24/2018,BP,BP,39.44,debit,Gas & Fuel,BP,Gas & Fuel
+05/25/2018,Internet Service Provider,Internet Service Provider,74.99,debit,Internet,Internet Service Provider,Internet
+05/25/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+05/28/2018,Movie Theater,Movie Theater,9.62,debit,Entertainment,Movie Theater,Entertainment
+05/28/2018,Grocery Store,Grocery Store,91.03,debit,Groceries,Grocery Store,Groceries
+05/29/2018,Movie Theater,Movie Theater,20.0,debit,Movies & DVDs,Movie Theater,Movies & Dvds
+05/29/2018,Movie Theater,Movie Theater,6.25,debit,Movies & DVDs,Movie Theater,Movies & Dvds
+06/01/2018,BP,BP,38.63,debit,Gas & Fuel,BP,Gas & Fuel
+06/01/2018,Grocery Store,Grocery Store,6.11,debit,Groceries,Grocery Store,Groceries
+06/01/2018,Amazon,Amazon,13.13,debit,Shopping,Amazon,Shopping
+06/02/2018,Credit Card Payment,Credit Card Payment,235.18,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/02/2018,Credit Card Payment,Credit Card Payment,466.36,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/03/2018,Italian Restaurant,Italian Restaurant,65.81,debit,Restaurants,Italian Restaurant,Restaurants
+06/04/2018,Credit Card Payment,Credit Card Payment,235.18,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/04/2018,Grocery Store,Grocery Store,24.12,debit,Groceries,Grocery Store,Groceries
+06/04/2018,Mortgage Payment,Mortgage Payment,1247.44,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+06/04/2018,Netflix,Netflix,11.76,debit,Movies & DVDs,Netflix,Movies & Dvds
+06/06/2018,Starbucks,Starbucks,4.0,debit,Coffee Shops,Starbucks,Coffee Shops
+06/08/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+06/08/2018,Gas Company,Gas Company,30.0,debit,Utilities,Gas Company,Utilities
+06/09/2018,Chick-Fil-A,Chick-Fil-A,16.18,debit,Fast Food,Chick-Fil-A,Fast Food
+06/09/2018,Grocery Store,Grocery Store,9.56,debit,Groceries,Grocery Store,Groceries
+06/09/2018,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+06/10/2018,Grocery Store,Grocery Store,46.01,debit,Groceries,Grocery Store,Groceries
+06/12/2018,Grocery Store,Grocery Store,12.55,debit,Groceries,Grocery Store,Groceries
+06/12/2018,Phone Company,Phone Company,89.46,debit,Mobile Phone,Phone Company,Mobile Phone
+06/14/2018,Credit Card Payment,Credit Card Payment,283.44,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/14/2018,Credit Card Payment,Credit Card Payment,283.44,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/14/2018,Grocery Store,Grocery Store,7.02,debit,Groceries,Grocery Store,Groceries
+06/15/2018,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+06/16/2018,Starbucks,Starbucks,3.0,debit,Coffee Shops,Starbucks,Coffee Shops
+06/16/2018,Pizza Place,Pizza Place,22.66,debit,Fast Food,Pizza Place,Fast Food
+06/16/2018,Grocery Store,Grocery Store,13.9,debit,Groceries,Grocery Store,Groceries
+06/18/2018,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+06/19/2018,Shell,Shell,38.52,debit,Gas & Fuel,Shell,Gas & Fuel
+06/19/2018,Grocery Store,Grocery Store,2.69,debit,Groceries,Grocery Store,Groceries
+06/20/2018,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+06/20/2018,Credit Card Payment,Credit Card Payment,89.45,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/20/2018,Barbershop,Barbershop,30.0,debit,Haircut,Barbershop,Other
+06/21/2018,Credit Card Payment,Credit Card Payment,89.45,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/22/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+06/23/2018,Brunch Restaurant,Brunch Restaurant,8.5,debit,Restaurants,Brunch Restaurant,Restaurants
+06/23/2018,Amazon,Amazon,74.97,debit,Shopping,Amazon,Shopping
+06/25/2018,Credit Card Payment,Credit Card Payment,942.76,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/25/2018,Credit Card Payment,Credit Card Payment,942.76,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/25/2018,Internet Service Provider,Internet Service Provider,74.99,debit,Internet,Internet Service Provider,Internet
+06/26/2018,Grocery Store,Grocery Store,9.62,debit,Groceries,Grocery Store,Groceries
+06/27/2018,Starbucks,Starbucks,3.5,debit,Coffee Shops,Starbucks,Coffee Shops
+06/27/2018,Pizza Place,Pizza Place,22.66,debit,Fast Food,Pizza Place,Fast Food
+06/28/2018,Grocery Store,Grocery Store,7.57,debit,Groceries,Grocery Store,Groceries
+07/01/2018,Amazon,Amazon,13.13,debit,Shopping,Amazon,Shopping
+07/02/2018,Mortgage Payment,Mortgage Payment,1247.44,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+07/02/2018,Movie Theater,Movie Theater,25.0,debit,Movies & DVDs,Movie Theater,Movies & Dvds
+07/02/2018,American Tavern,American Tavern,36.44,debit,Restaurants,American Tavern,Restaurants
+07/04/2018,BP,BP,34.48,debit,Gas & Fuel,BP,Gas & Fuel
+07/04/2018,Netflix,Netflix,11.76,debit,Movies & DVDs,Netflix,Movies & Dvds
+07/05/2018,Grocery Store,Grocery Store,44.25,debit,Groceries,Grocery Store,Groceries
+07/05/2018,Amazon,Amazon,212.32,debit,Shopping,Amazon,Shopping
+07/06/2018,Amazon Video,Amazon Video,6.41,debit,Movies & DVDs,Amazon Video,Movies & Dvds
+07/06/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+07/08/2018,Credit Card Payment,Credit Card Payment,259.87,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/09/2018,Credit Card Payment,Credit Card Payment,242.16,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/09/2018,Credit Card Payment,Credit Card Payment,259.87,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/09/2018,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+07/10/2018,Credit Card Payment,Credit Card Payment,242.16,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/10/2018,Grocery Store,Grocery Store,5.39,debit,Groceries,Grocery Store,Groceries
+07/10/2018,Gas Company,Gas Company,30.0,debit,Utilities,Gas Company,Utilities
+07/11/2018,Phone Company,Phone Company,89.46,debit,Mobile Phone,Phone Company,Mobile Phone
+07/14/2018,Go Mart,Go Mart,33.51,debit,Gas & Fuel,Go Mart,Gas & Fuel
+07/15/2018,Circle K,Circle K,36.24,debit,Gas & Fuel,Circle K,Gas & Fuel
+07/17/2018,Wendy's,Wendy's,15.23,debit,Fast Food,Wendy's,Fast Food
+07/17/2018,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+07/17/2018,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+07/18/2018,Irish Restaurant,Irish Restaurant,28.54,debit,Alcohol & Bars,Irish Restaurant,Alcohol & Bars
+07/18/2018,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+07/20/2018,Credit Card Payment,Credit Card Payment,61.43,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/20/2018,Credit Card Payment,Credit Card Payment,102.88,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/20/2018,Credit Card Payment,Credit Card Payment,102.88,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/20/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+07/21/2018,Grocery Store,Grocery Store,28.93,debit,Groceries,Grocery Store,Groceries
+07/21/2018,Barbershop,Barbershop,30.0,debit,Haircut,Barbershop,Other
+07/23/2018,Credit Card Payment,Credit Card Payment,61.43,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/23/2018,Starbucks,Starbucks,9.58,debit,Fast Food,Starbucks,Fast Food
+07/24/2018,American Tavern,American Tavern,26.59,debit,Restaurants,American Tavern,Restaurants
+07/25/2018,Internet Service Provider,Internet Service Provider,74.99,debit,Internet,Internet Service Provider,Internet
+07/26/2018,Conoco,Conoco,33.67,debit,Gas & Fuel,Conoco,Gas & Fuel
+07/28/2018,Grocery Store,Grocery Store,7.61,debit,Groceries,Grocery Store,Groceries
+07/30/2018,American Tavern,American Tavern,34.38,debit,Restaurants,American Tavern,Restaurants
+07/31/2018,Brewing Company,Brewing Company,6.6,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+08/01/2018,Amazon,Amazon,13.13,debit,Shopping,Amazon,Shopping
+08/02/2018,Credit Card Payment,Credit Card Payment,816.27,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/02/2018,Shell,Shell,40.44,debit,Gas & Fuel,Shell,Gas & Fuel
+08/02/2018,Mortgage Payment,Mortgage Payment,1247.44,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+08/03/2018,Grocery Store,Grocery Store,6.27,debit,Groceries,Grocery Store,Groceries
+08/03/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+08/04/2018,Netflix,Netflix,11.76,debit,Movies & DVDs,Netflix,Movies & Dvds
+08/06/2018,Amazon,Amazon,76.47,debit,Shopping,Amazon,Shopping
+08/09/2018,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+08/09/2018,Gas Company,Gas Company,30.0,debit,Utilities,Gas Company,Utilities
+08/10/2018,Phone Company,Phone Company,89.4,debit,Mobile Phone,Phone Company,Mobile Phone
+08/11/2018,Chick-Fil-A,Chick-Fil-A,13.67,debit,Fast Food,Chick-Fil-A,Fast Food
+08/11/2018,Valero,Valero,33.66,debit,Gas & Fuel,Valero,Gas & Fuel
+08/15/2018,Credit Card Payment,Credit Card Payment,269.56,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/15/2018,Credit Card Payment,Credit Card Payment,159.38,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/15/2018,Shell,Shell,41.07,debit,Gas & Fuel,Shell,Gas & Fuel
+08/15/2018,Grocery Store,Grocery Store,5.64,debit,Groceries,Grocery Store,Groceries
+08/15/2018,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+08/16/2018,Credit Card Payment,Credit Card Payment,269.56,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/16/2018,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+08/17/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+08/17/2018,Amazon,Amazon,14.98,debit,Shopping,Amazon,Shopping
+08/18/2018,Amazon,Amazon,23.47,debit,Shopping,Amazon,Shopping
+08/20/2018,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+08/21/2018,Credit Card Payment,Credit Card Payment,34.18,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/21/2018,Credit Card Payment,Credit Card Payment,99.76,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/21/2018,Credit Card Payment,Credit Card Payment,99.76,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/22/2018,Credit Card Payment,Credit Card Payment,34.18,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/24/2018,American Tavern,American Tavern,42.31,debit,Restaurants,American Tavern,Restaurants
+08/27/2018,Internet Service Provider,Internet Service Provider,74.99,debit,Internet,Internet Service Provider,Internet
+08/30/2018,Shell,Shell,35.65,debit,Gas & Fuel,Shell,Gas & Fuel
+08/31/2018,Grocery Store,Grocery Store,11.64,debit,Groceries,Grocery Store,Groceries
+08/31/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+09/01/2018,Brewing Company,Brewing Company,47.4,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+09/01/2018,Amazon,Amazon,13.13,debit,Shopping,Amazon,Shopping
+09/02/2018,Amazon,Amazon,109.83,debit,Shopping,Amazon,Shopping
+09/04/2018,Credit Card Payment,Credit Card Payment,687.29,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/04/2018,Credit Card Payment,Credit Card Payment,687.29,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/04/2018,Mortgage Payment,Mortgage Payment,1247.44,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+09/04/2018,Netflix,Netflix,11.76,debit,Movies & DVDs,Netflix,Movies & Dvds
+09/07/2018,Gas Company,Gas Company,30.0,debit,Utilities,Gas Company,Utilities
+09/09/2018,Brewing Company,Brewing Company,18.0,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+09/09/2018,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+09/11/2018,BP,BP,38.86,debit,Gas & Fuel,BP,Gas & Fuel
+09/11/2018,Grocery Store,Grocery Store,7.87,debit,Groceries,Grocery Store,Groceries
+09/12/2018,Grocery Store,Grocery Store,47.16,debit,Groceries,Grocery Store,Groceries
+09/12/2018,Phone Company,Phone Company,89.4,debit,Mobile Phone,Phone Company,Mobile Phone
+09/13/2018,Grocery Store,Grocery Store,5.64,debit,Groceries,Grocery Store,Groceries
+09/14/2018,Credit Card Payment,Credit Card Payment,134.34,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/14/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+09/17/2018,Grocery Store,Grocery Store,10.17,debit,Groceries,Grocery Store,Groceries
+09/17/2018,Grocery Store,Grocery Store,8.8,debit,Groceries,Grocery Store,Groceries
+09/17/2018,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+09/18/2018,Grocery Store,Grocery Store,4.32,debit,Groceries,Grocery Store,Groceries
+09/18/2018,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+09/19/2018,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+09/19/2018,Barbershop,Barbershop,30.0,debit,Haircut,Barbershop,Other
+09/20/2018,Amazon,Amazon,47.38,debit,Shopping,Amazon,Shopping
+09/22/2018,Hardware Store,Hardware Store,69.4,debit,Home Improvement,Hardware Store,Home Improvement
+09/22/2018,Hardware Store,Hardware Store,6.83,debit,Home Improvement,Hardware Store,Home Improvement
+09/25/2018,Internet Service Provider,Internet Service Provider,74.99,debit,Internet,Internet Service Provider,Internet
+09/25/2018,Sushi Restaurant,Sushi Restaurant,48.64,debit,Restaurants,Sushi Restaurant,Restaurants
+09/26/2018,Starbucks,Starbucks,5.0,debit,Coffee Shops,Starbucks,Coffee Shops
+09/26/2018,Exxon,Exxon,38.0,debit,Gas & Fuel,Exxon,Gas & Fuel
+09/27/2018,Valero,Valero,40.71,debit,Gas & Fuel,Valero,Gas & Fuel
+09/28/2018,Credit Card Payment,Credit Card Payment,128.12,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/28/2018,Credit Card Payment,Credit Card Payment,284.96,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/28/2018,Credit Card Payment,Credit Card Payment,284.96,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/28/2018,Grocery Store,Grocery Store,13.36,debit,Groceries,Grocery Store,Groceries
+09/28/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+09/29/2018,Greek Restaurant,Greek Restaurant,23.26,debit,Restaurants,Greek Restaurant,Restaurants
+09/29/2018,German Restaurant,German Restaurant,46.7,debit,Restaurants,German Restaurant,Restaurants
+10/01/2018,Starbucks,Starbucks,3.0,debit,Coffee Shops,Starbucks,Coffee Shops
+10/01/2018,Credit Card Payment,Credit Card Payment,128.12,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+10/01/2018,Grocery Store,Grocery Store,15.66,debit,Groceries,Grocery Store,Groceries
+10/01/2018,Amazon,Amazon,13.13,debit,Shopping,Amazon,Shopping
+10/02/2018,Credit Card Payment,Credit Card Payment,124.03,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+10/02/2018,Credit Card Payment,Credit Card Payment,124.03,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+10/02/2018,Mortgage Payment,Mortgage Payment,1209.18,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+10/04/2018,Netflix,Netflix,11.76,debit,Movies & DVDs,Netflix,Movies & Dvds
+10/06/2018,American Tavern,American Tavern,27.0,debit,Restaurants,American Tavern,Restaurants
+10/08/2018,Shell,Shell,38.06,debit,Gas & Fuel,Shell,Gas & Fuel
+10/08/2018,Hardware Store,Hardware Store,80.65,debit,Home Improvement,Hardware Store,Home Improvement
+10/08/2018,Hardware Store,Hardware Store,31.2,debit,Home Improvement,Hardware Store,Home Improvement
+10/09/2018,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+10/09/2018,Amazon,Amazon,19.98,debit,Shopping,Amazon,Shopping
+10/09/2018,Gas Company,Gas Company,30.0,debit,Utilities,Gas Company,Utilities
+10/10/2018,Grocery Store,Grocery Store,53.68,debit,Groceries,Grocery Store,Groceries
+10/11/2018,Phone Company,Phone Company,89.4,debit,Mobile Phone,Phone Company,Mobile Phone
+10/12/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+10/16/2018,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+10/17/2018,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+10/18/2018,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+10/18/2018,Grocery Store,Grocery Store,33.55,debit,Groceries,Grocery Store,Groceries
+10/18/2018,Hardware Store,Hardware Store,45.24,debit,Home Improvement,Hardware Store,Home Improvement
+10/18/2018,Brunch Restaurant,Brunch Restaurant,8.0,debit,Restaurants,Brunch Restaurant,Restaurants
+10/21/2018,Credit Card Payment,Credit Card Payment,544.37,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+10/22/2018,Credit Card Payment,Credit Card Payment,353.83,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+10/22/2018,Credit Card Payment,Credit Card Payment,353.83,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+10/22/2018,BP,BP,34.66,debit,Gas & Fuel,BP,Gas & Fuel
+10/23/2018,Grocery Store,Grocery Store,7.57,debit,Groceries,Grocery Store,Groceries
+10/25/2018,Internet Service Provider,Internet Service Provider,74.99,debit,Internet,Internet Service Provider,Internet
+10/25/2018,Amazon,Amazon,29.98,debit,Shopping,Amazon,Shopping
+10/26/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+10/27/2018,American Tavern,American Tavern,25.4,debit,Restaurants,American Tavern,Restaurants
+10/28/2018,Brewing Company,Brewing Company,12.71,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+10/28/2018,Seafood Restaurant,Seafood Restaurant,14.75,debit,Food & Dining,Seafood Restaurant,Other
+10/28/2018,Grocery Store,Grocery Store,92.49,debit,Groceries,Grocery Store,Groceries
+10/28/2018,Italian Restaurant,Italian Restaurant,54.0,debit,Restaurants,Italian Restaurant,Restaurants
+10/31/2018,Grocery Store,Grocery Store,5.64,debit,Groceries,Grocery Store,Groceries
+11/01/2018,Amazon,Amazon,13.13,debit,Shopping,Amazon,Shopping
+11/02/2018,Credit Card Payment,Credit Card Payment,262.51,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+11/02/2018,Credit Card Payment,Credit Card Payment,262.51,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+11/02/2018,Mortgage Payment,Mortgage Payment,1209.18,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+11/03/2018,Pizza Place,Pizza Place,23.66,debit,Fast Food,Pizza Place,Fast Food
+11/04/2018,Netflix,Netflix,11.76,debit,Movies & DVDs,Netflix,Movies & Dvds
+11/05/2018,Shell,Shell,36.51,debit,Gas & Fuel,Shell,Gas & Fuel
+11/06/2018,Amazon,Amazon,53.95,debit,Shopping,Amazon,Shopping
+11/06/2018,Gas Company,Gas Company,30.0,debit,Utilities,Gas Company,Utilities
+11/08/2018,Grocery Store,Grocery Store,5.64,debit,Groceries,Grocery Store,Groceries
+11/09/2018,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+11/09/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+11/10/2018,Brewing Company,Brewing Company,27.0,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+11/10/2018,Chick-Fil-A,Chick-Fil-A,14.19,debit,Fast Food,Chick-Fil-A,Fast Food
+11/10/2018,Food Truck,Food Truck,24.4,debit,Groceries,Food Truck,Groceries
+11/12/2018,Grocery Store,Grocery Store,10.18,debit,Groceries,Grocery Store,Groceries
+11/12/2018,American Tavern,American Tavern,22.33,debit,Restaurants,American Tavern,Restaurants
+11/13/2018,Grocery Store,Grocery Store,4.8,debit,Groceries,Grocery Store,Groceries
+11/13/2018,Grocery Store,Grocery Store,37.43,debit,Groceries,Grocery Store,Groceries
+11/13/2018,Grocery Store,Grocery Store,10.15,debit,Groceries,Grocery Store,Groceries
+11/13/2018,Phone Company,Phone Company,89.54,debit,Mobile Phone,Phone Company,Mobile Phone
+11/14/2018,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+11/16/2018,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+11/17/2018,Brewing Company,Brewing Company,22.8,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+11/17/2018,Hardware Store,Hardware Store,15.47,debit,Home Improvement,Hardware Store,Home Improvement
+11/17/2018,Hardware Store,Hardware Store,6.4,debit,Home Improvement,Hardware Store,Home Improvement
+11/17/2018,Greek Restaurant,Greek Restaurant,23.26,debit,Restaurants,Greek Restaurant,Restaurants
+11/19/2018,Brewing Company,Brewing Company,20.0,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+11/19/2018,QuikTrip,QuikTrip,29.15,debit,Gas & Fuel,QuikTrip,Gas & Fuel
+11/19/2018,Hardware Store,Hardware Store,10.02,debit,Home Improvement,Hardware Store,Home Improvement
+11/20/2018,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+11/20/2018,Credit Card Payment,Credit Card Payment,421.96,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+11/21/2018,Grocery Store,Grocery Store,5.64,debit,Groceries,Grocery Store,Groceries
+11/21/2018,Hardware Store,Hardware Store,37.41,debit,Home Improvement,Hardware Store,Home Improvement
+11/23/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+11/26/2018,American Tavern,American Tavern,16.8,debit,Alcohol & Bars,American Tavern,Alcohol & Bars
+11/26/2018,Internet Service Provider,Internet Service Provider,74.99,debit,Internet,Internet Service Provider,Internet
+11/27/2018,Movie Theater,Movie Theater,17.0,debit,Movies & DVDs,Movie Theater,Movies & Dvds
+11/27/2018,American Tavern,American Tavern,28.4,debit,Restaurants,American Tavern,Restaurants
+11/29/2018,Credit Card Payment,Credit Card Payment,582.99,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+11/29/2018,Credit Card Payment,Credit Card Payment,751.5,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+11/30/2018,Credit Card Payment,Credit Card Payment,582.99,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+11/30/2018,Grocery Store,Grocery Store,6.27,debit,Groceries,Grocery Store,Groceries
+12/01/2018,Grocery Store,Grocery Store,5.64,debit,Groceries,Grocery Store,Groceries
+12/01/2018,Brunch Restaurant,Brunch Restaurant,8.0,debit,Restaurants,Brunch Restaurant,Restaurants
+12/01/2018,Amazon,Amazon,13.13,debit,Shopping,Amazon,Shopping
+12/03/2018,BP,BP,30.03,debit,Gas & Fuel,BP,Gas & Fuel
+12/03/2018,Grocery Store,Grocery Store,148.15,debit,Groceries,Grocery Store,Groceries
+12/03/2018,Mortgage Payment,Mortgage Payment,1209.18,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+12/04/2018,Starbucks,Starbucks,3.0,debit,Coffee Shops,Starbucks,Coffee Shops
+12/04/2018,Latin Restaurant,Latin Restaurant,20.65,debit,Fast Food,Latin Restaurant,Fast Food
+12/04/2018,Netflix,Netflix,11.76,debit,Movies & DVDs,Netflix,Movies & Dvds
+12/06/2018,Grocery Store,Grocery Store,21.38,debit,Groceries,Grocery Store,Groceries
+12/06/2018,Grocery Store,Grocery Store,13.48,debit,Groceries,Grocery Store,Groceries
+12/06/2018,Gas Company,Gas Company,40.0,debit,Utilities,Gas Company,Utilities
+12/07/2018,Barbershop,Barbershop,30.0,debit,Haircut,Barbershop,Other
+12/07/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+12/08/2018,Grocery Store,Grocery Store,12.64,debit,Groceries,Grocery Store,Groceries
+12/09/2018,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+12/11/2018,Brunch Restaurant,Brunch Restaurant,10.29,debit,Restaurants,Brunch Restaurant,Restaurants
+12/12/2018,Phone Company,Phone Company,89.54,debit,Mobile Phone,Phone Company,Mobile Phone
+12/13/2018,Thai Restaurant,Thai Restaurant,27.0,debit,Restaurants,Thai Restaurant,Restaurants
+12/14/2018,Grocery Store,Grocery Store,21.39,debit,Groceries,Grocery Store,Groceries
+12/14/2018,Hardware Store,Hardware Store,17.1,debit,Home Improvement,Hardware Store,Home Improvement
+12/14/2018,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+12/17/2018,American Tavern,American Tavern,63.0,debit,Food & Dining,American Tavern,Other
+12/17/2018,BP,BP,20.01,debit,Gas & Fuel,BP,Gas & Fuel
+12/17/2018,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+12/18/2018,Starbucks,Starbucks,3.0,debit,Coffee Shops,Starbucks,Coffee Shops
+12/18/2018,Credit Card Payment,Credit Card Payment,311.02,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+12/18/2018,Credit Card Payment,Credit Card Payment,311.02,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+12/18/2018,Fancy Restaurant,Fancy Restaurant,56.52,debit,Restaurants,Fancy Restaurant,Restaurants
+12/18/2018,Amazon,Amazon,49.99,debit,Shopping,Amazon,Shopping
+12/18/2018,Amazon,Amazon,41.72,debit,Shopping,Amazon,Shopping
+12/18/2018,Amazon,Amazon,24.3,debit,Shopping,Amazon,Shopping
+12/19/2018,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+12/19/2018,Amazon,Amazon,43.01,debit,Shopping,Amazon,Shopping
+12/20/2018,Credit Card Payment,Credit Card Payment,464.03,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+12/20/2018,Shell,Shell,30.38,debit,Gas & Fuel,Shell,Gas & Fuel
+12/21/2018,Credit Card Payment,Credit Card Payment,464.03,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+12/21/2018,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+12/22/2018,New York Deli,New York Deli,21.38,debit,Fast Food,New York Deli,Fast Food
+12/22/2018,Hardware Store,Hardware Store,22.14,debit,Home Improvement,Hardware Store,Home Improvement
+12/23/2018,Hardware Store,Hardware Store,28.0,debit,Home Improvement,Hardware Store,Home Improvement
+12/24/2018,Hardware Store,Hardware Store,38.4,debit,Home Improvement,Hardware Store,Home Improvement
+12/26/2018,Chick-Fil-A,Chick-Fil-A,56.07,debit,Fast Food,Chick-Fil-A,Fast Food
+12/26/2018,Shell,Shell,32.47,debit,Gas & Fuel,Shell,Gas & Fuel
+12/26/2018,Shell,Shell,7.48,debit,Gas & Fuel,Shell,Gas & Fuel
+12/26/2018,Internet Service Provider,Internet Service Provider,75.99,debit,Internet,Internet Service Provider,Internet
+12/26/2018,Amazon,Amazon,44.99,debit,Shopping,Amazon,Shopping
+12/28/2018,Brewing Company,Brewing Company,12.0,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+12/29/2018,Brewing Company,Brewing Company,14.0,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+12/29/2018,Credit Card Payment,Credit Card Payment,860.05,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+12/29/2018,Grocery Store,Grocery Store,55.04,debit,Groceries,Grocery Store,Groceries
+01/01/2019,Amazon,Amazon,13.09,debit,Shopping,Amazon,Shopping
+01/02/2019,Credit Card Payment,Credit Card Payment,499.6,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+01/03/2019,Mortgage Payment,Mortgage Payment,1100.0,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+01/03/2019,Amazon,Amazon,42.1,debit,Shopping,Amazon,Shopping
+01/04/2019,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+01/05/2019,American Tavern,American Tavern,23.49,debit,Restaurants,American Tavern,Restaurants
+01/08/2019,Gas Company,Gas Company,45.0,debit,Utilities,Gas Company,Utilities
+01/09/2019,Credit Card Payment,Credit Card Payment,491.45,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+01/09/2019,Credit Card Payment,Credit Card Payment,491.45,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+01/09/2019,Credit Card Payment,Credit Card Payment,281.84,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+01/09/2019,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+01/10/2019,Grocery Store,Grocery Store,58.79,debit,Groceries,Grocery Store,Groceries
+01/10/2019,Barbershop,Barbershop,30.0,debit,Haircut,Barbershop,Other
+01/10/2019,Phone Company,Phone Company,65.0,debit,Mobile Phone,Phone Company,Mobile Phone
+01/14/2019,Shell,Shell,28.92,debit,Gas & Fuel,Shell,Gas & Fuel
+01/15/2019,Grocery Store,Grocery Store,6.06,debit,Groceries,Grocery Store,Groceries
+01/16/2019,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+01/16/2019,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+01/18/2019,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+01/18/2019,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+01/21/2019,Credit Card Payment,Credit Card Payment,277.99,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+01/22/2019,Credit Card Payment,Credit Card Payment,277.99,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+01/24/2019,Grocery Store,Grocery Store,21.06,debit,Groceries,Grocery Store,Groceries
+01/24/2019,Amazon,Amazon,11.7,debit,Shopping,Amazon,Shopping
+01/24/2019,Amazon,Amazon,4.21,debit,Shopping,Amazon,Shopping
+01/25/2019,Internet Service Provider,Internet Service Provider,75.0,debit,Internet,Internet Service Provider,Internet
+01/31/2019,Credit Card Payment,Credit Card Payment,1900.0,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+01/31/2019,Shell,Shell,31.32,debit,Gas & Fuel,Shell,Gas & Fuel
+02/01/2019,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+02/01/2019,Roadside Diner,Roadside Diner,9.47,debit,Restaurants,Roadside Diner,Restaurants
+02/01/2019,Amazon,Amazon,13.09,debit,Shopping,Amazon,Shopping
+02/04/2019,Hardware Store,Hardware Store,86.97,debit,Home Improvement,Hardware Store,Home Improvement
+02/04/2019,Netflix,Netflix,11.76,debit,Television,Netflix,Other
+02/05/2019,Mortgage Payment,Mortgage Payment,1100.0,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+02/07/2019,Gas Company,Gas Company,65.0,debit,Utilities,Gas Company,Utilities
+02/08/2019,Starbucks,Starbucks,3.0,debit,Coffee Shops,Starbucks,Coffee Shops
+02/08/2019,Thai Restaurant,Thai Restaurant,27.47,debit,Restaurants,Thai Restaurant,Restaurants
+02/09/2019,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+02/11/2019,Starbucks,Starbucks,3.0,debit,Coffee Shops,Starbucks,Coffee Shops
+02/11/2019,Credit Card Payment,Credit Card Payment,133.95,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+02/11/2019,BP,BP,24.01,debit,Gas & Fuel,BP,Gas & Fuel
+02/12/2019,Grocery Store,Grocery Store,30.54,debit,Groceries,Grocery Store,Groceries
+02/12/2019,Phone Company,Phone Company,65.0,debit,Mobile Phone,Phone Company,Mobile Phone
+02/13/2019,Grocery Store,Grocery Store,8.21,debit,Groceries,Grocery Store,Groceries
+02/15/2019,Credit Card Payment,Credit Card Payment,207.47,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+02/15/2019,Credit Card Payment,Credit Card Payment,207.47,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+02/15/2019,Grocery Store,Grocery Store,4.59,debit,Groceries,Grocery Store,Groceries
+02/15/2019,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+02/15/2019,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+02/16/2019,Brewing Company,Brewing Company,8.0,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+02/16/2019,American Tavern,American Tavern,32.75,debit,Restaurants,American Tavern,Restaurants
+02/16/2019,Amazon,Amazon,37.45,debit,Shopping,Amazon,Shopping
+02/19/2019,Credit Card Payment,Credit Card Payment,574.84,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+02/19/2019,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+02/20/2019,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+02/20/2019,Credit Card Payment,Credit Card Payment,292.54,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+02/20/2019,Barbershop,Barbershop,30.0,debit,Haircut,Barbershop,Other
+02/21/2019,Credit Card Payment,Credit Card Payment,292.54,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+02/21/2019,Grocery Store,Grocery Store,46.96,debit,Groceries,Grocery Store,Groceries
+02/25/2019,BP,BP,33.8,debit,Gas & Fuel,BP,Gas & Fuel
+02/25/2019,Internet Service Provider,Internet Service Provider,75.0,debit,Internet,Internet Service Provider,Internet
+02/27/2019,Roadside Diner,Roadside Diner,25.77,debit,Restaurants,Roadside Diner,Restaurants
+02/28/2019,Grocery Store,Grocery Store,32.07,debit,Groceries,Grocery Store,Groceries
+03/01/2019,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+03/01/2019,Amazon,Amazon,13.09,debit,Shopping,Amazon,Shopping
+03/04/2019,Grocery Store,Grocery Store,92.04,debit,Groceries,Grocery Store,Groceries
+03/04/2019,Mortgage Payment,Mortgage Payment,1100.0,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+03/04/2019,Netflix,Netflix,11.76,debit,Television,Netflix,Other
+03/05/2019,Fancy Restaurant,Fancy Restaurant,7.0,debit,Restaurants,Fancy Restaurant,Restaurants
+03/06/2019,Credit Card Payment,Credit Card Payment,491.86,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+03/08/2019,BP,BP,34.08,debit,Gas & Fuel,BP,Gas & Fuel
+03/08/2019,Amazon,Amazon,27.17,debit,Shopping,Amazon,Shopping
+03/08/2019,Gas Company,Gas Company,49.0,debit,Utilities,Gas Company,Utilities
+03/09/2019,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+03/12/2019,Phone Company,Phone Company,65.0,debit,Mobile Phone,Phone Company,Mobile Phone
+03/12/2019,Bakery Place,Bakery Place,3.02,debit,Restaurants,Bakery Place,Restaurants
+03/13/2019,Credit Card Payment,Credit Card Payment,532.86,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+03/13/2019,Credit Card Payment,Credit Card Payment,301.79,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+03/14/2019,Credit Card Payment,Credit Card Payment,305.27,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+03/14/2019,Credit Card Payment,Credit Card Payment,301.79,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+03/14/2019,Brunch Restaurant,Brunch Restaurant,8.0,debit,Restaurants,Brunch Restaurant,Restaurants
+03/15/2019,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+03/15/2019,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+03/18/2019,Best Buy,Best Buy,320.99,debit,Electronics & Software,Best Buy,Other
+03/18/2019,Grocery Store,Grocery Store,16.23,debit,Groceries,Grocery Store,Groceries
+03/19/2019,Amazon,Amazon,13.84,debit,Shopping,Amazon,Shopping
+03/19/2019,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+03/20/2019,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+03/22/2019,BP,BP,37.51,debit,Gas & Fuel,BP,Gas & Fuel
+03/23/2019,Starbucks,Starbucks,5.2,debit,Coffee Shops,Starbucks,Coffee Shops
+03/25/2019,Internet Service Provider,Internet Service Provider,75.0,debit,Internet,Internet Service Provider,Internet
+03/26/2019,Amazon,Amazon,16.04,debit,Shopping,Amazon,Shopping
+03/27/2019,Brewing Company,Brewing Company,49.63,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+03/27/2019,Grocery Store,Grocery Store,4.46,debit,Groceries,Grocery Store,Groceries
+03/29/2019,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+03/30/2019,Starbucks,Starbucks,12.84,debit,Coffee Shops,Starbucks,Coffee Shops
+03/31/2019,Credit Card Payment,Credit Card Payment,957.6,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/01/2019,Credit Card Payment,Credit Card Payment,1552.65,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/01/2019,Credit Card Payment,Credit Card Payment,600.51,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/01/2019,Amazon,Amazon,13.09,debit,Shopping,Amazon,Shopping
+04/02/2019,Mortgage Payment,Mortgage Payment,1100.0,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+04/04/2019,Grocery Store,Grocery Store,5.64,debit,Groceries,Grocery Store,Groceries
+04/04/2019,Amazon,Amazon,35.9,debit,Shopping,Amazon,Shopping
+04/04/2019,Netflix,Netflix,11.76,debit,Television,Netflix,Other
+04/06/2019,Amazon,Amazon,27.54,debit,Shopping,Amazon,Shopping
+04/08/2019,Gas Company,Gas Company,30.0,debit,Utilities,Gas Company,Utilities
+04/09/2019,Credit Card Payment,Credit Card Payment,436.75,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/09/2019,Grocery Store,Grocery Store,10.7,debit,Groceries,Grocery Store,Groceries
+04/09/2019,Barbershop,Barbershop,30.0,debit,Haircut,Barbershop,Other
+04/09/2019,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+04/10/2019,Phone Company,Phone Company,65.0,debit,Mobile Phone,Phone Company,Mobile Phone
+04/12/2019,Best Buy,Best Buy,44.93,debit,Electronics & Software,Best Buy,Other
+04/12/2019,Grocery Store,Grocery Store,41.34,debit,Groceries,Grocery Store,Groceries
+04/12/2019,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+04/13/2019,QuikTrip,QuikTrip,38.94,debit,Gas & Fuel,QuikTrip,Gas & Fuel
+04/13/2019,Grocery Store,Grocery Store,16.87,debit,Groceries,Grocery Store,Groceries
+04/13/2019,Vietnamese Restaurant,Vietnamese Restaurant,20.64,debit,Restaurants,Vietnamese Restaurant,Restaurants
+04/15/2019,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+04/16/2019,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+04/18/2019,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+04/18/2019,Credit Card Payment,Credit Card Payment,604.32,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/18/2019,Credit Card Payment,Credit Card Payment,458.1,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/19/2019,Credit Card Payment,Credit Card Payment,604.32,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/19/2019,Grocery Store,Grocery Store,10.89,debit,Groceries,Grocery Store,Groceries
+04/22/2019,Brewing Company,Brewing Company,14.4,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+04/22/2019,Greek Restaurant,Greek Restaurant,64.52,debit,Restaurants,Greek Restaurant,Restaurants
+04/23/2019,Hardware Store,Hardware Store,29.56,debit,Home Improvement,Hardware Store,Home Improvement
+04/25/2019,Internet Service Provider,Internet Service Provider,75.0,debit,Internet,Internet Service Provider,Internet
+04/26/2019,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+04/27/2019,Brewing Company,Brewing Company,40.0,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+04/27/2019,Credit Card Payment,Credit Card Payment,268.96,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/27/2019,American Tavern,American Tavern,14.74,debit,Restaurants,American Tavern,Restaurants
+04/29/2019,Credit Card Payment,Credit Card Payment,268.96,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+04/29/2019,Grocery Store,Grocery Store,5.64,debit,Groceries,Grocery Store,Groceries
+04/30/2019,BP,BP,39.08,debit,Gas & Fuel,BP,Gas & Fuel
+05/01/2019,Amazon,Amazon,13.09,debit,Shopping,Amazon,Shopping
+05/02/2019,Mortgage Payment,Mortgage Payment,1100.0,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+05/03/2019,Credit Card Payment,Credit Card Payment,758.07,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+05/04/2019,Netflix,Netflix,13.9,debit,Television,Netflix,Other
+05/06/2019,Amazon,Amazon,16.94,debit,Shopping,Amazon,Shopping
+05/07/2019,Amazon,Amazon,38.56,debit,Shopping,Amazon,Shopping
+05/09/2019,Best Buy,Best Buy,331.69,debit,Electronics & Software,Best Buy,Other
+05/09/2019,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+05/09/2019,Target,Target,3.2,debit,Shopping,Target,Shopping
+05/09/2019,Gas Company,Gas Company,30.0,debit,Utilities,Gas Company,Utilities
+05/10/2019,Best Buy,Best Buy,21.39,debit,Electronics & Software,Best Buy,Other
+05/10/2019,Phone Company,Phone Company,65.0,debit,Mobile Phone,Phone Company,Mobile Phone
+05/10/2019,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+05/13/2019,Credit Card Payment,Credit Card Payment,480.88,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+05/13/2019,QuikTrip,QuikTrip,35.24,debit,Gas & Fuel,QuikTrip,Gas & Fuel
+05/13/2019,Fancy Restaurant,Fancy Restaurant,98.19,debit,Restaurants,Fancy Restaurant,Restaurants
+05/13/2019,Greek Restaurant,Greek Restaurant,23.11,debit,Restaurants,Greek Restaurant,Restaurants
+05/14/2019,Grocery Store,Grocery Store,2.02,debit,Groceries,Grocery Store,Groceries
+05/15/2019,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+05/17/2019,Credit Card Payment,Credit Card Payment,575.33,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+05/17/2019,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+05/20/2019,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+05/20/2019,Credit Card Payment,Credit Card Payment,415.47,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+05/20/2019,American Tavern,American Tavern,32.53,debit,Restaurants,American Tavern,Restaurants
+05/24/2019,Credit Card Payment,Credit Card Payment,765.68,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+05/24/2019,Hardware Store,Hardware Store,27.96,debit,Home Improvement,Hardware Store,Home Improvement
+05/24/2019,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+05/24/2019,Brunch Restaurant,Brunch Restaurant,8.0,debit,Restaurants,Brunch Restaurant,Restaurants
+05/25/2019,QuikTrip,QuikTrip,36.76,debit,Gas & Fuel,QuikTrip,Gas & Fuel
+05/25/2019,Hardware Store,Hardware Store,30.99,debit,Home Improvement,Hardware Store,Home Improvement
+05/27/2019,Mexican Restaurant,Mexican Restaurant,34.33,debit,Restaurants,Mexican Restaurant,Restaurants
+05/28/2019,Credit Card Payment,Credit Card Payment,765.68,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+05/30/2019,Internet Service Provider,Internet Service Provider,75.0,debit,Internet,Internet Service Provider,Internet
+05/30/2019,American Tavern,American Tavern,34.82,debit,Restaurants,American Tavern,Restaurants
+06/01/2019,Amazon,Amazon,13.09,debit,Shopping,Amazon,Shopping
+06/03/2019,Starbucks,Starbucks,2.75,debit,Coffee Shops,Starbucks,Coffee Shops
+06/03/2019,Credit Card Payment,Credit Card Payment,260.95,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/03/2019,Mortgage Payment,Mortgage Payment,1100.0,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+06/04/2019,Barbershop,Barbershop,30.0,debit,Haircut,Barbershop,Other
+06/04/2019,Netflix,Netflix,13.9,debit,Television,Netflix,Other
+06/05/2019,Grocery Store,Grocery Store,23.0,debit,Groceries,Grocery Store,Groceries
+06/05/2019,Mexican Restaurant,Mexican Restaurant,23.24,debit,Restaurants,Mexican Restaurant,Restaurants
+06/06/2019,Starbucks,Starbucks,3.75,debit,Coffee Shops,Starbucks,Coffee Shops
+06/06/2019,Grocery Store,Grocery Store,5.64,debit,Groceries,Grocery Store,Groceries
+06/07/2019,Credit Card Payment,Credit Card Payment,458.56,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/07/2019,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+06/07/2019,Gas Company,Gas Company,30.0,debit,Utilities,Gas Company,Utilities
+06/09/2019,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+06/12/2019,Phone Company,Phone Company,65.0,debit,Mobile Phone,Phone Company,Mobile Phone
+06/13/2019,Credit Card Payment,Credit Card Payment,152.72,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/13/2019,Credit Card Payment,Credit Card Payment,152.72,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/14/2019,Grocery Store,Grocery Store,10.69,debit,Groceries,Grocery Store,Groceries
+06/15/2019,BP,BP,33.16,debit,Gas & Fuel,BP,Gas & Fuel
+06/17/2019,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+06/17/2019,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+06/18/2019,Brewing Company,Brewing Company,15.0,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+06/18/2019,Shell,Shell,41.83,debit,Gas & Fuel,Shell,Gas & Fuel
+06/19/2019,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+06/20/2019,Credit Card Payment,Credit Card Payment,375.26,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/20/2019,Mike's Construction Co.,Mike's Construction Co.,9200.0,debit,Home Improvement,Mike's Construction Co.,Home Improvement
+06/20/2019,Credit Card Payment,Credit Card Payment,100.68,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/21/2019,Credit Card Payment,Credit Card Payment,100.68,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+06/21/2019,Biweekly Paycheck,Biweekly Paycheck,2000.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+06/24/2019,Brewing Company,Brewing Company,15.0,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+06/28/2019,BP,BP,30.64,debit,Gas & Fuel,BP,Gas & Fuel
+06/30/2019,Internet Service Provider,Internet Service Provider,75.0,debit,Internet,Internet Service Provider,Internet
+07/01/2019,Starbucks,Starbucks,7.0,debit,Coffee Shops,Starbucks,Coffee Shops
+07/01/2019,Grocery Store,Grocery Store,99.47,debit,Groceries,Grocery Store,Groceries
+07/01/2019,Hawaiian Grill,Hawaiian Grill,24.97,debit,Restaurants,Hawaiian Grill,Restaurants
+07/01/2019,Thai Restaurant,Thai Restaurant,24.0,debit,Restaurants,Thai Restaurant,Restaurants
+07/01/2019,Amazon,Amazon,13.09,debit,Shopping,Amazon,Shopping
+07/02/2019,Hardware Store,Hardware Store,229.9,debit,Home Improvement,Hardware Store,Home Improvement
+07/02/2019,Mortgage Payment,Mortgage Payment,1100.0,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+07/04/2019,Netflix,Netflix,13.9,debit,Television,Netflix,Other
+07/05/2019,Brewing Company,Brewing Company,19.0,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+07/05/2019,Biweekly Paycheck,Biweekly Paycheck,2250.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+07/06/2019,Credit Card Payment,Credit Card Payment,220.08,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/06/2019,Grocery Store,Grocery Store,92.98,debit,Groceries,Grocery Store,Groceries
+07/06/2019,Greek Restaurant,Greek Restaurant,23.26,debit,Restaurants,Greek Restaurant,Restaurants
+07/07/2019,Hardware Store,Hardware Store,103.14,debit,Home Improvement,Hardware Store,Home Improvement
+07/08/2019,Credit Card Payment,Credit Card Payment,305.28,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/08/2019,Credit Card Payment,Credit Card Payment,220.08,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/09/2019,Credit Card Payment,Credit Card Payment,549.72,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/09/2019,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+07/10/2019,Phone Company,Phone Company,65.0,debit,Mobile Phone,Phone Company,Mobile Phone
+07/10/2019,Gas Company,Gas Company,30.0,debit,Utilities,Gas Company,Utilities
+07/15/2019,Grocery Store,Grocery Store,87.14,debit,Groceries,Grocery Store,Groceries
+07/16/2019,Amazon,Amazon,89.99,debit,Shopping,Amazon,Shopping
+07/16/2019,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+07/17/2019,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+07/18/2019,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+07/18/2019,Credit Card Payment,Credit Card Payment,814.5,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/18/2019,BP,BP,36.42,debit,Gas & Fuel,BP,Gas & Fuel
+07/18/2019,Grocery Store,Grocery Store,29.83,debit,Groceries,Grocery Store,Groceries
+07/18/2019,Brunch Restaurant,Brunch Restaurant,8.82,debit,Restaurants,Brunch Restaurant,Restaurants
+07/19/2019,Credit Card Payment,Credit Card Payment,115.52,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/19/2019,Biweekly Paycheck,Biweekly Paycheck,2250.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+07/19/2019,Mexican Restaurant,Mexican Restaurant,28.0,debit,Restaurants,Mexican Restaurant,Restaurants
+07/22/2019,Credit Card Payment,Credit Card Payment,257.08,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/22/2019,Thai Restaurant,Thai Restaurant,26.67,debit,Restaurants,Thai Restaurant,Restaurants
+07/23/2019,Credit Card Payment,Credit Card Payment,257.08,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+07/24/2019,Starbucks,Starbucks,2.5,debit,Coffee Shops,Starbucks,Coffee Shops
+07/27/2019,Barbershop,Barbershop,30.0,debit,Haircut,Barbershop,Other
+07/28/2019,Hardware Store,Hardware Store,44.31,debit,Home Improvement,Hardware Store,Home Improvement
+07/29/2019,Grocery Store,Grocery Store,5.35,debit,Groceries,Grocery Store,Groceries
+07/29/2019,Fancy Restaurant,Fancy Restaurant,44.92,debit,Restaurants,Fancy Restaurant,Restaurants
+07/30/2019,Grocery Store,Grocery Store,15.77,debit,Groceries,Grocery Store,Groceries
+07/30/2019,Internet Service Provider,Internet Service Provider,75.0,debit,Internet,Internet Service Provider,Internet
+08/01/2019,Amazon,Amazon,13.09,debit,Shopping,Amazon,Shopping
+08/02/2019,Mortgage Payment,Mortgage Payment,1100.0,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+08/02/2019,Biweekly Paycheck,Biweekly Paycheck,2250.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+08/03/2019,BP,BP,36.36,debit,Gas & Fuel,BP,Gas & Fuel
+08/03/2019,Grocery Store,Grocery Store,3.96,debit,Groceries,Grocery Store,Groceries
+08/03/2019,American Tavern,American Tavern,23.47,debit,Restaurants,American Tavern,Restaurants
+08/04/2019,Netflix,Netflix,13.9,debit,Television,Netflix,Other
+08/05/2019,Brewing Company,Brewing Company,18.0,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+08/05/2019,Credit Card Payment,Credit Card Payment,349.28,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/05/2019,Credit Card Payment,Credit Card Payment,117.65,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/06/2019,Credit Card Payment,Credit Card Payment,521.17,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/06/2019,Credit Card Payment,Credit Card Payment,117.65,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/06/2019,Hardware Store,Hardware Store,125.0,debit,Home Improvement,Hardware Store,Home Improvement
+08/08/2019,Grocery Store,Grocery Store,11.72,debit,Groceries,Grocery Store,Groceries
+08/09/2019,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+08/09/2019,Gas Company,Gas Company,30.0,debit,Utilities,Gas Company,Utilities
+08/12/2019,Phone Company,Phone Company,65.0,debit,Mobile Phone,Phone Company,Mobile Phone
+08/12/2019,Thai Restaurant,Thai Restaurant,26.67,debit,Restaurants,Thai Restaurant,Restaurants
+08/14/2019,Starbucks,Starbucks,2.75,debit,Coffee Shops,Starbucks,Coffee Shops
+08/15/2019,Credit Card Payment,Credit Card Payment,335.2,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/15/2019,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+08/16/2019,Biweekly Paycheck,Biweekly Paycheck,2250.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+08/16/2019,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+08/17/2019,Credit Card Payment,Credit Card Payment,87.17,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/17/2019,Grocery Store,Grocery Store,33.15,debit,Groceries,Grocery Store,Groceries
+08/17/2019,Barbershop,Barbershop,19.0,debit,Haircut,Barbershop,Other
+08/17/2019,American Tavern,American Tavern,3.5,debit,Restaurants,American Tavern,Restaurants
+08/19/2019,Credit Card Payment,Credit Card Payment,1248.95,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+08/20/2019,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+08/20/2019,Starbucks,Starbucks,2.75,debit,Coffee Shops,Starbucks,Coffee Shops
+08/21/2019,Shell,Shell,34.69,debit,Gas & Fuel,Shell,Gas & Fuel
+08/23/2019,Starbucks,Starbucks,2.75,debit,Coffee Shops,Starbucks,Coffee Shops
+08/25/2019,Brunch Restaurant,Brunch Restaurant,39.43,debit,Restaurants,Brunch Restaurant,Restaurants
+08/26/2019,Hardware Store,Hardware Store,66.75,debit,Home Improvement,Hardware Store,Home Improvement
+08/29/2019,Starbucks,Starbucks,3.0,debit,Coffee Shops,Starbucks,Coffee Shops
+08/30/2019,Starbucks,Starbucks,2.75,debit,Coffee Shops,Starbucks,Coffee Shops
+08/30/2019,Internet Service Provider,Internet Service Provider,75.0,debit,Internet,Internet Service Provider,Internet
+08/30/2019,Biweekly Paycheck,Biweekly Paycheck,2250.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+08/31/2019,Hardware Store,Hardware Store,68.04,debit,Home Improvement,Hardware Store,Home Improvement
+08/31/2019,BBQ Restaurant,BBQ Restaurant,41.78,debit,Restaurants,BBQ Restaurant,Restaurants
+09/01/2019,Amazon,Amazon,13.09,debit,Shopping,Amazon,Shopping
+09/03/2019,Mortgage Payment,Mortgage Payment,1100.0,debit,Mortgage & Rent,Mortgage Payment,Mortgage & Rent
+09/03/2019,Fancy Restaurant,Fancy Restaurant,41.24,debit,Restaurants,Fancy Restaurant,Restaurants
+09/04/2019,Netflix,Netflix,13.9,debit,Television,Netflix,Other
+09/05/2019,Starbucks,Starbucks,3.75,debit,Coffee Shops,Starbucks,Coffee Shops
+09/06/2019,Credit Card Payment,Credit Card Payment,1390.37,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/06/2019,Credit Card Payment,Credit Card Payment,1390.37,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/06/2019,Credit Card Payment,Credit Card Payment,502.75,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/07/2019,Brewing Company,Brewing Company,12.87,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+09/08/2019,Brewing Company,Brewing Company,19.3,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+09/09/2019,Shell,Shell,28.77,debit,Gas & Fuel,Shell,Gas & Fuel
+09/09/2019,Grocery Store,Grocery Store,65.09,debit,Groceries,Grocery Store,Groceries
+09/09/2019,Hardware Store,Hardware Store,26.25,debit,Home Improvement,Hardware Store,Home Improvement
+09/09/2019,Spotify,Spotify,10.69,debit,Music,Spotify,Music
+09/09/2019,Gas Company,Gas Company,30.0,debit,Utilities,Gas Company,Utilities
+09/11/2019,Credit Card Payment,Credit Card Payment,360.56,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/11/2019,Phone Company,Phone Company,65.0,debit,Mobile Phone,Phone Company,Mobile Phone
+09/12/2019,Credit Card Payment,Credit Card Payment,360.56,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/13/2019,Starbucks,Starbucks,2.75,debit,Coffee Shops,Starbucks,Coffee Shops
+09/13/2019,Biweekly Paycheck,Biweekly Paycheck,2250.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+09/14/2019,Grocery Store,Grocery Store,46.44,debit,Groceries,Grocery Store,Groceries
+09/15/2019,Amazon,Amazon,47.66,debit,Shopping,Amazon,Shopping
+09/16/2019,Credit Card Payment,Credit Card Payment,90.57,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/16/2019,Credit Card Payment,Credit Card Payment,90.57,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/16/2019,City Water Charges,City Water Charges,35.0,debit,Utilities,City Water Charges,Utilities
+09/17/2019,Credit Card Payment,Credit Card Payment,186.13,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/17/2019,Power Company,Power Company,60.0,debit,Utilities,Power Company,Utilities
+09/18/2019,State Farm,State Farm,75.0,debit,Auto Insurance,State Farm,Auto Insurance
+09/18/2019,Credit Card Payment,Credit Card Payment,1606.46,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/19/2019,Brewing Company,Brewing Company,40.81,debit,Alcohol & Bars,Brewing Company,Alcohol & Bars
+09/19/2019,Starbucks,Starbucks,2.75,debit,Coffee Shops,Starbucks,Coffee Shops
+09/20/2019,Credit Card Payment,Credit Card Payment,9.43,credit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/22/2019,Seafood Restaurant,Seafood Restaurant,131.1,debit,Restaurants,Seafood Restaurant,Restaurants
+09/23/2019,Credit Card Payment,Credit Card Payment,9.43,debit,Credit Card Payment,Credit Card Payment,Credit Card Payment
+09/23/2019,Grocery Store,Grocery Store,27.71,debit,Groceries,Grocery Store,Groceries
+09/23/2019,Amazon,Amazon,24.63,debit,Shopping,Amazon,Shopping
+09/27/2019,Biweekly Paycheck,Biweekly Paycheck,2250.0,credit,Paycheck,Biweekly Paycheck,Paycheck
+09/28/2019,BP,BP,33.46,debit,Gas & Fuel,BP,Gas & Fuel
+09/28/2019,Sheetz,Sheetz,4.27,debit,Gas & Fuel,Sheetz,Gas & Fuel
+09/30/2019,Starbucks,Starbucks,1.75,debit,Coffee Shops,Starbucks,Coffee Shops
+09/30/2019,Internet Service Provider,Internet Service Provider,75.0,debit,Internet,Internet Service Provider,Internet
